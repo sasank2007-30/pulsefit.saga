@@ -1,1 +1,0 @@
-Add your photo to this folder and name it sasank-photo.jpg (or update the image path in index.html).
